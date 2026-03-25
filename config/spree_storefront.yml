@@ -1,0 +1,28 @@
+default:
+  navigation:
+    - title: Moda Feminina
+      subtitle: Categorias
+      url: /t/moda-feminina
+      items:
+        - :title: Vestidos Longos
+          :url: /t/moda-feminina/vestidos-longos
+        - :title: Macaquinhos Curtos
+          :url: /t/moda-feminina/macaquinhos-curtos
+        - :title: Macaquinhos Pantacourt
+          :url: /t/moda-feminina/macaquinhos-pantacourt
+        - :title: Blusas
+          :url: /t/moda-feminina/blusas
+    - title: Moda Praia
+      subtitle: Categorias
+      url: /t/moda-praia
+      items:
+        - :title: Saída de Praia Longa
+          :url: /t/moda-praia/saida-longa
+        - :title: Saída de Praia Curta
+          :url: /t/moda-praia/saida-curta
+        - :title: Saída de Praia Infantil
+          :url: /t/moda-praia/saida-infantil
+        - :title: Shorts e Blusas
+          :url: /t/moda-praia/shorts-blusas
+        - :title: Calça Envelope
+          :url: /t/moda-praia/calca-envelope
